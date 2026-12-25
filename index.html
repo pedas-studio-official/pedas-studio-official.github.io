@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pedas Studio: print and digital design</title>
+<meta name="claude:search" content="Website for Pedas Studio, an independent print and digital design studio. Visitors browse single-item design prices, pick quantities to see an estimate, compare monthly plans and send the request on WhatsApp. Red and white layout.">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--fg:#1a1212;--mute:#6d5c5d;--line:#f0d4d5;--red:#c8161d;--deep:#8c0e14;--accent:#c8161d;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#1b1112;--fg:#fbeeee;--mute:#c6a9ab;--line:#47292b;--accent:#ff7b80;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#1b1112;--fg:#fbeeee;--mute:#c6a9ab;--line:#47292b;--accent:#ff7b80;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 Poppins,Arial,sans-serif}
+.w{max-width:60rem;margin:auto;padding:0 1.25rem}
+header{background:var(--red);color:#fff;padding:1.5rem 0 4rem}
+nav{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;font-weight:600}
+nav a{color:#fff;margin-left:1rem}
+h1{font-size:clamp(2.8rem,11vw,6.5rem);line-height:.98;font-weight:800;margin:3rem 0 .5rem}
+header p{max-width:34rem;margin-bottom:1.5rem}
+.btn{display:inline-block;background:#fff;color:var(--deep);padding:.8rem 1.4rem;font:600 1rem Poppins,Arial,sans-serif;text-decoration:none;border:0;border-radius:4px}
+section{padding-top:3.5rem}
+h2{font-size:1.8rem;line-height:1.2;margin-bottom:.75rem}
+h3{color:var(--accent);margin:2rem 0 .25rem}
+.row{display:grid;grid-template-columns:1fr auto 4rem;gap:1rem;align-items:center;padding:.7rem 0;border-bottom:1px solid var(--line)}
+.row small{display:block;color:var(--mute)}
+.row b{font-size:1.2rem}
+input{width:4rem;padding:.4rem;background:var(--bg);color:var(--fg);border:1px solid var(--mute);border-radius:4px;font:inherit}
+#bar{position:sticky;bottom:0;background:var(--deep);color:#fff;padding:.8rem 1rem calc(.8rem + env(safe-area-inset-bottom,0px));display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-top:1.5rem}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem}
+.plans div{border-top:4px solid var(--red);padding:1rem 0}
+.plans b{font-size:2rem;display:block}
+footer{background:var(--deep);color:#fff;margin-top:4rem;padding:3rem 0}
+footer a{color:#fff}
+.show{display:block;width:100%;max-width:38rem;margin:2.5rem auto 0}
+@media(prefers-reduced-motion:no-preference){.f{animation:f 4s ease-in-out infinite alternate}.b{animation-delay:-1.3s}.c{animation-delay:-2.6s}}
+@keyframes f{to{transform:translateY(10px)}}
+.shot{display:block;width:100%;margin-top:2.5rem;border-radius:8px}
+.band{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:2rem;align-items:center;margin-top:2rem}
+.band:nth-of-type(even) .pic{order:1}
+@media(max-width:36rem){.band:nth-of-type(even) .pic{order:0}}
+.band a{color:var(--accent);font-weight:600}
+.band h3{margin-top:0;font-size:1.5rem;line-height:1.3}
+.pic{position:relative;aspect-ratio:4/3;background:var(--red);color:#fff;border-radius:8px;overflow:hidden;display:grid;place-items:center;font-size:2rem;font-weight:800}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+header{background:linear-gradient(var(--red) 55%,var(--deep) 85%,var(--red))}
+.cloud{display:block;width:100%;height:auto;margin-top:3rem}
+header{position:relative}
+nav{padding-right:6.5rem}
+#lang{position:absolute;top:1rem;right:1rem;display:flex;border:1px solid #fff;border-radius:4px;overflow:hidden}
+#lang button{border:0;background:none;color:#fff;font:600 .85rem Poppins,Arial,sans-serif;padding:.45rem .75rem;cursor:pointer}
+#lang button[aria-pressed=true]{background:#fff;color:#8c0e14}
+</style></head><body>
+<header><div id="lang" role="group" aria-label="Language"><button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="ms" aria-pressed="false">BM</button></div><div class="w">
+<nav><span>Pedas Studio 🌶️</span><span><a href="#services">Services</a><a href="#prices">Prices</a><a href="#plans">Plans</a><a href="#contact">Contact</a></span></nav>
+<h1>Half the price<br>of a junior.</h1>
+<p><strong style="display:block;font-size:1.35rem;line-height:1.35;margin-bottom:.5rem">An independent design studio that helps grow your business.</strong>Professional design expertise without the expensive cost. Digital, print &amp; brand design for your business.</p>
+<a class="btn" href="#prices">See single-item prices</a>
+<svg class="cloud" viewBox="0 0 800 420" role="img" aria-label="Design services: packaging, branding, catalogues, menus, banners, signage, labels, buntings, logo, flyers, posters, name cards, roll-ups, social media, websites, brochures, price lists, print, landing pages, promo clips, company profiles, web banners, festive kits, whatsapp graphics, pouches" font-family="Poppins,Arial,sans-serif" font-weight="800">
+<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="40" y1="0" x2="760" y2="0"><stop stop-color="#ffc9cc"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#ffc53d"/></linearGradient></defs>
+<g fill="url(#g)">
+<text x="40" y="260" font-size="126.8" textLength="720" lengthAdjust="spacingAndGlyphs">DESIGN</text>
+<text x="200" y="160" font-size="63.4" textLength="370" lengthAdjust="spacingAndGlyphs">PACKAGING</text>
+<text transform="translate(625 160) rotate(-90)" font-size="63.4" textLength="150" lengthAdjust="spacingAndGlyphs">BRANDING</text>
+<text x="240" y="105" font-size="42.3" textLength="260" lengthAdjust="spacingAndGlyphs">CATALOGUES</text>
+<text x="508" y="105" font-size="42.3" textLength="64" lengthAdjust="spacingAndGlyphs">MENUS</text>
+<text x="200" y="65" font-size="42.3" textLength="180" lengthAdjust="spacingAndGlyphs">BANNERS</text>
+<text x="390" y="65" font-size="42.3" textLength="180" lengthAdjust="spacingAndGlyphs">SIGNAGE</text>
+<text x="200" y="28" font-size="25.4" textLength="150" lengthAdjust="spacingAndGlyphs">LABELS</text>
+<text transform="translate(188 160) rotate(-90)" font-size="53.5" textLength="130" lengthAdjust="spacingAndGlyphs">BUNTINGS</text>
+<text transform="translate(138 115) rotate(-90)" font-size="42.3" textLength="85" lengthAdjust="spacingAndGlyphs">LOGO</text>
+<text x="40" y="160" font-size="49.3" textLength="100" lengthAdjust="spacingAndGlyphs">FLYERS</text>
+<text x="636" y="160" font-size="49.3" textLength="124" lengthAdjust="spacingAndGlyphs">POSTERS</text>
+<text x="636" y="116" font-size="22.5" textLength="124" lengthAdjust="spacingAndGlyphs">NAME CARDS</text>
+<text transform="translate(654 90) rotate(-90)" font-size="25.4" textLength="78" lengthAdjust="spacingAndGlyphs">ROLL-UPS</text>
+<text x="200" y="312" font-size="59.2" textLength="330" lengthAdjust="spacingAndGlyphs">SOCIAL MEDIA</text>
+<text transform="translate(585 410) rotate(-90)" font-size="63.4" textLength="140" lengthAdjust="spacingAndGlyphs">WEBSITES</text>
+<text x="595" y="302" font-size="45.1" textLength="165" lengthAdjust="spacingAndGlyphs">BROCHURES</text>
+<text transform="translate(190 400) rotate(-90)" font-size="56.3" textLength="130" lengthAdjust="spacingAndGlyphs">PRICE LISTS</text>
+<text transform="translate(140 366) rotate(-90)" font-size="59.2" textLength="96" lengthAdjust="spacingAndGlyphs">PRINT</text>
+<text x="200" y="342" font-size="31.0" textLength="190" lengthAdjust="spacingAndGlyphs">LANDING PAGES</text>
+<text x="400" y="342" font-size="31.0" textLength="130" lengthAdjust="spacingAndGlyphs">PROMO CLIPS</text>
+<text x="200" y="382" font-size="42.3" textLength="330" lengthAdjust="spacingAndGlyphs">COMPANY PROFILES</text>
+<text x="595" y="332" font-size="28.2" textLength="165" lengthAdjust="spacingAndGlyphs">WEB BANNERS</text>
+<text x="595" y="360" font-size="25.4" textLength="165" lengthAdjust="spacingAndGlyphs">FESTIVE KITS</text>
+<text x="200" y="408" font-size="22.5" textLength="245" lengthAdjust="spacingAndGlyphs">WHATSAPP GRAPHICS</text>
+<text x="455" y="408" font-size="22.5" textLength="75" lengthAdjust="spacingAndGlyphs">POUCHES</text>
+</g></svg>
+</div></header>
+<main class="w">
+<section id="services"><h2>What we can do for your business</h2>
+<p>Print, digital and brand design, backed by 20 years of experience.</p>
+<div class="band"><div class="pic"><span>Digital</span><img src="digital.jpg" alt="Social media and website design" onerror="this.remove()"></div><div><h3>Turn scrolls into enquiries</h3><p>Social posts, short clips and websites that lead customers to your WhatsApp.</p><a href="#prices">See digital prices</a></div></div>
+<div class="band"><div class="pic"><span>Print</span><img src="print.jpg" alt="Bunting and flyer design" onerror="this.remove()"></div><div><h3>Bring people through the door</h3><p>Buntings, signboards, flyers and menus that can be read at a glance.</p><a href="#prices">See print prices</a></div></div>
+<div class="band"><div class="pic"><span>Packaging</span><img src="packaging.jpg" alt="Packaging and label design" onerror="this.remove()"></div><div><h3>Get picked off the shelf</h3><p>Labels, pouches and boxes that make your product easy to notice and ready for the printer.</p><a href="#prices">See packaging prices</a></div></div>
+</section>
+<section id="prices"><h2>Order one design at a time</h2>
+<p>Enter a quantity to build your estimate. “Junior rate” is our estimate of what a junior designer typically charges in Malaysia. Prices are starting prices for design only, with 2 revision rounds. Domain and hosting are extra.</p>
+<div id="list"></div>
+<div id="bar"><span id="total" aria-live="polite">Estimate: RM0</span><a class="btn" id="send" target="_blank" rel="noopener">Ask on WhatsApp</a></div>
+</section>
+<section id="plans"><h2>Monthly design plans</h2>
+<div class="plans">
+<div><h3>Starter Support</h3><b>RM850</b>a month, up to 8 items. Social posts, label and price-list updates, flyers and buntings. 2–3 working days.</div>
+<div><h3>Half-Junior Core (most popular)</h3><b>RM1,350</b>a month, up to 16 items, about 25–30 hours. Packaging adaptations, banners, price lists, social visuals and short reels. 1–2 working days.</div>
+<div><h3>Growth / Multi-SKU</h3><b>RM2,100</b>a month, up to 28 items, about 45–50 hours. Dieline prep, catalogues, campaigns and web banners. 24–48 hour priority.</div>
+</div></section>
+</main>
+<footer id="contact"><div class="w"><h2>Let’s make it look as good as it is.</h2>
+<p>Free ideas and a clear quote. Zero obligation.</p>
+<p><a href="https://wa.me/601123608193" target="_blank" rel="noopener">WhatsApp +6011-2360 8193</a><br>
+<a href="mailto:pedas.studio.official@gmail.com">pedas.studio.official@gmail.com</a><br>
+</p>
+<p style="border-top:1px solid #ffffff55;margin-top:2rem;padding-top:1.5rem;text-align:center"><a class="btn" style="color:#8c0e14" href="https://yussaimee-source.github.io/My-2026-Portfolio/" target="_blank" rel="noopener">Meet me</a></p></div></footer>
+<script>
+// [name, note, junior rate, our price]
+const data={
+"Print":[["Flyer or poster","A4/A5, one side",150,75],["Flyer","Two sides",240,120],["Banner or bunting","One size",150,75],["Signboard artwork","One side",200,100],["Name card","Two sides",100,50],["Menu or price list","Per A4 page",120,60],["Catalogue or company profile","Per page, minimum 8 pages",100,50]],
+"Packaging and brand":[["Product label","One new design",200,100],["Label variation","Extra flavour or size",60,30],["Pouch or box packaging","One SKU, supplied dieline",800,400],["Simple logo","2 concepts",500,250]],
+"Digital":[["Social media visual","One static post",100,50],["Web banner","One size",100,50],["Short promo clip","Up to 15 seconds, your footage",200,100],["Landing page","One page",1500,750],["Company website","Up to 5 pages",2800,1400]]};
+const rm=n=>"RM"+n.toLocaleString("en-MY"),items=[];
+for(const[g,rows]of Object.entries(data)){
+list.insertAdjacentHTML("beforeend",`<h3>${g}</h3>`);
+for(const[n,note,j,p]of rows){
+list.insertAdjacentHTML("beforeend",`<label class="row"><span>${n}<small>${note}. Junior rate about ${rm(j)}</small></span><b>${rm(p)}</b><input type="number" min="0" max="999" inputmode="numeric" placeholder="0" aria-label="Quantity: ${n}, ${note}"></label>`);
+items.push([()=>tr(n)+" ("+tr(note)+")",p,list.lastElementChild.querySelector("input")]);
+}}
+function update(){
+let t=0,lines=[];
+for(const[n,p,i]of items){const q=Math.max(0,Math.floor(+i.value||0));if(q){t+=q*p;lines.push(q+" x "+n())}}
+total.textContent=(lang==="ms"?"Anggaran: dari ":"Estimate: from ")+rm(t);
+const ms=lang==="ms";
+const msg=lines.length?(ms?"Hai Pedas Studio, saya mahu sebut harga untuk:\n":"Hi Pedas Studio, I would like a quote for:\n")+lines.join("\n")+(ms?"\nAnggaran: ":"\nEstimate: ")+rm(t):(ms?"Hai Pedas Studio, saya mahu sebut harga reka bentuk.":"Hi Pedas Studio, I would like a design quote.");
+send.href="https://wa.me/601123608193?text="+encodeURIComponent(msg);
+}
+
+const MS={"LABELS":"LABEL","MENUS":"MENU","BUNTINGS":"BUNTING","POUCHES":"POUCH","BANNERS":"BANNER","POSTERS":"POSTER","Services": "Perkhidmatan", "Prices": "Harga", "Plans": "Pelan", "Contact": "Hubungi", "Half the price": "Separuh harga", "of a junior.": "pereka junior.", "An independent design studio that helps grow your business.": "Studio reka bentuk bebas yang membantu mengembangkan perniagaan anda.", "Professional design expertise without the expensive cost. Digital, print & brand design for your business.": "Kepakaran reka bentuk profesional tanpa kos yang mahal. Reka bentuk digital, cetakan & jenama untuk perniagaan anda.", "See single-item prices": "Lihat harga seunit", "What we can do for your business": "Apa yang boleh kami bantu untuk perniagaan anda", "Print, digital and brand design, backed by 20 years of experience.": "Reka Bentuk Cetakan, Digital & Penjenamaan — Dipacu Lebih 20 Tahun Pengalaman bidang Kreatif.", "Digital": "Digital", "Turn scrolls into enquiries": "Posting Anda Menarik Minat Pelanggan!", "Social posts, short clips and websites that lead customers to your WhatsApp.": "Hantaran media sosial, klip pendek dan laman web yang membawa pelanggan ke WhatsApp anda.", "See digital prices": "Lihat harga digital", "Print": "Cetakan", "Bring people through the door": "Tarik pelanggan ke kedai anda", "Buntings, signboards, flyers and menus that can be read at a glance.": "Bunting, papan tanda, risalah dan menu yang mudah dibaca sekali pandang.", "See print prices": "Lihat harga cetakan", "Packaging": "Pembungkusan", "Get picked off the shelf": "Jadi pilihan di rak", "Labels, pouches and boxes that make your product easy to notice and ready for the printer.": "Label, pouch dan kotak yang menonjolkan produk anda dan sedia untuk dihantar ke pencetak.", "See packaging prices": "Lihat harga pembungkusan", "Order one design at a time": "Tempah satu reka bentuk pada satu masa", "Enter a quantity to build your estimate. “Junior rate” is our estimate of what a junior designer typically charges in Malaysia. Prices are starting prices for design only, with 2 revision rounds. Domain and hosting are extra.": "Masukkan kuantiti untuk melihat anggaran. “Kadar junior” ialah anggaran kami bagi caj biasa pereka junior di Malaysia. Harga adalah harga permulaan untuk reka bentuk sahaja, termasuk 2 pusingan pindaan. Domain dan hosting dikenakan caj tambahan.", "Ask on WhatsApp": "Tanya di WhatsApp", "Monthly design plans": "Pelan reka bentuk bulanan", "Starter Support": "Sokongan Asas", "Half-Junior Core (most popular)": "Teras Separuh Junior (paling popular)", "Growth / Multi-SKU": "Pertumbuhan / Pelbagai SKU", "a month, up to 8 items. Social posts, label and price-list updates, flyers and buntings. 2–3 working days.": "sebulan, sehingga 8 item. Hantaran media sosial, kemas kini label dan senarai harga, risalah dan bunting. 2–3 hari bekerja.", "a month, up to 16 items, about 25–30 hours. Packaging adaptations, banners, price lists, social visuals and short reels. 1–2 working days.": "sebulan, sehingga 16 item, kira-kira 25–30 jam. Adaptasi pembungkusan, banner, senarai harga, visual media sosial dan reel pendek. 1–2 hari bekerja.", "a month, up to 28 items, about 45–50 hours. Dieline prep, catalogues, campaigns and web banners. 24–48 hour priority.": "sebulan, sehingga 28 item, kira-kira 45–50 jam. Penyediaan dieline, katalog, kempen dan banner web. Keutamaan 24–48 jam.", "Let’s make it look as good as it is.": "Jadikan rupanya sehebat kualitinya.", "Free ideas and a clear quote. Zero obligation.": "Idea percuma dan sebut harga yang jelas. Tanpa sebarang komitmen.", "Meet me": "Kenali saya", "Packaging and brand": "Pembungkusan dan jenama", "Flyer or poster": "Risalah atau poster", "A4/A5, one side": "A4/A5, satu muka", "Flyer": "Risalah", "Two sides": "Dua muka", "Banner or bunting": "Banner atau bunting", "One size": "Satu saiz", "Signboard artwork": "Reka bentuk papan tanda", "One side": "Satu muka", "Name card": "Kad nama", "Menu or price list": "Menu atau senarai harga", "Per A4 page": "Setiap muka surat A4", "Catalogue or company profile": "Katalog atau profil syarikat", "Per page, minimum 8 pages": "Setiap muka surat, minimum 8 muka surat", "Product label": "Label produk", "One new design": "Satu reka bentuk baharu", "Label variation": "Variasi label", "Extra flavour or size": "Perisa atau saiz tambahan", "Pouch or box packaging": "Pembungkusan pouch atau kotak", "One SKU, supplied dieline": "Satu SKU, dieline disediakan pelanggan", "Simple logo": "Logo ringkas", "2 concepts": "2 konsep", "Social media visual": "Visual media sosial", "One static post": "Satu hantaran statik", "Web banner": "Banner web", "Short promo clip": "Klip promosi pendek", "Up to 15 seconds, your footage": "Sehingga 15 saat, rakaman anda", "Landing page": "Halaman pendaratan", "One page": "Satu halaman", "Company website": "Laman web syarikat", "Up to 5 pages": "Sehingga 5 halaman", "DESIGN": "REKA BENTUK", "PACKAGING": "PEMBUNGKUSAN", "BRANDING": "JENAMA", "CATALOGUES": "KATALOG", "SIGNAGE": "PAPAN TANDA", "FLYERS": "RISALAH", "NAME CARDS": "KAD NAMA", "SOCIAL MEDIA": "MEDIA SOSIAL", "WEBSITES": "LAMAN WEB", "BROCHURES": "BROSUR", "PRICE LISTS": "SENARAI HARGA", "PRINT": "CETAKAN", "LANDING PAGES": "HALAMAN PROMOSI", "PROMO CLIPS": "KLIP PROMOSI", "COMPANY PROFILES": "PROFIL SYARIKAT", "WEB BANNERS": "BANNER WEB", "FESTIVE KITS": "KIT PERAYAAN", "WHATSAPP GRAPHICS": "GRAFIK WHATSAPP"};
+let lang="en";
+const tr=x=>lang==="ms"&&MS[x]||x;
+const nodes=[],walk=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+while(walk.nextNode()){const n=walk.currentNode;if(!n.parentElement.closest("script,#total"))nodes.push([n,n.nodeValue]);}
+function setLang(l){
+lang=l;document.documentElement.lang=l;
+for(const[n,o]of nodes){
+const k=o.trim().replace(/\s+/g," "),m=k.match(/^(.*)\. Junior rate about (RM.*)$/);
+const v=m?tr(m[1])+(l==="ms"?". Kadar junior sekitar ":". Junior rate about ")+m[2]:tr(k);
+n.nodeValue=v===k?o:o.replace(o.trim(),()=>v);
+}
+for(const b of document.querySelectorAll("#lang button"))b.setAttribute("aria-pressed",b.dataset.l===l);
+update();
+}
+document.getElementById("lang").addEventListener("click",e=>{if(e.target.dataset.l)setLang(e.target.dataset.l)});
+list.addEventListener("input",update);update();
+</script></body></html>
